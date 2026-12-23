@@ -35,6 +35,7 @@
             <h2>Mes projets</h2>
             <?php if (count($projets) > 0): ?>
                 <p>Voici quelques exemples de mon travail (<?= count($projets) ?> projets)</p>
+                <div class="cards">
                 <?php foreach ($projets as $projet): ?>
                     <article>
                         <img src="<?= htmlspecialchars($projet['image']) ?>"
@@ -45,6 +46,7 @@
                         <p><?= htmlspecialchars($projet['tech']) ?></p>
                     </article>
                 <?php endforeach; ?>
+                </div>
             <?php else: ?>
                 <p>Je n’ai pas encore de projets.</p>
             <?php endif; ?>
